@@ -2564,7 +2564,7 @@
     ]
   },
   {
-    "perf_id": "current",
+    "perf_id": 158799,
     "date_text": "Tue, Dec 1, 2026 at 7:00 PM",
     "datetime": "2026-12-01T19:00:00",
     "expected_label": "Tue, Dec 1, 2026 at 7:00 PM",
@@ -2588,6 +2588,24 @@
       },
       {
         "role": "Fate",
+        "performer": "Tara Jackson",
+        "replaces": null,
+        "bio": "is honored to have made her Broadway debut in Hadestown in 2021! Hailing from Calgary, Alberta, she is an honors graduate from Berklee College of Music. Favorite credits include her three-time award-winning performances of Celie in The Color Purple and Hadestown\u2019s Canadian premiere. For Rome and Tayo. @taraatee",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Tara_Jackson.jpg"
+      }
+    ]
+  },
+  {
+    "perf_id": "current",
+    "date_text": "Wed, Dec 2, 2026 at 7:00 PM",
+    "datetime": "2026-12-02T19:00:00",
+    "expected_label": "Wed, Dec 2, 2026 at 7:00 PM",
+    "date_match": true,
+    "served_date": null,
+    "no_changes": false,
+    "changes": [
+      {
+        "role": "Persephone",
         "performer": "Tara Jackson",
         "replaces": null,
         "bio": "is honored to have made her Broadway debut in Hadestown in 2021! Hailing from Calgary, Alberta, she is an honors graduate from Berklee College of Music. Favorite credits include her three-time award-winning performances of Celie in The Color Purple and Hadestown\u2019s Canadian premiere. For Rome and Tayo. @taraatee",
