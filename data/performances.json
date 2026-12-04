@@ -2596,7 +2596,7 @@
     ]
   },
   {
-    "perf_id": "current",
+    "perf_id": 158815,
     "date_text": "Wed, Dec 2, 2026 at 7:00 PM",
     "datetime": "2026-12-02T19:00:00",
     "expected_label": "Wed, Dec 2, 2026 at 7:00 PM",
@@ -2610,6 +2610,38 @@
         "replaces": null,
         "bio": "is honored to have made her Broadway debut in Hadestown in 2021! Hailing from Calgary, Alberta, she is an honors graduate from Berklee College of Music. Favorite credits include her three-time award-winning performances of Celie in The Color Purple and Hadestown\u2019s Canadian premiere. For Rome and Tayo. @taraatee",
         "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Tara_Jackson.jpg"
+      }
+    ]
+  },
+  {
+    "perf_id": "current",
+    "date_text": "Thu, Dec 3, 2026 at 7:00 PM",
+    "datetime": "2026-12-03T19:00:00",
+    "expected_label": "Thu, Dec 3, 2026 at 7:00 PM",
+    "date_match": true,
+    "served_date": null,
+    "no_changes": false,
+    "changes": [
+      {
+        "role": "Persephone",
+        "performer": "Tara Jackson",
+        "replaces": null,
+        "bio": "is honored to have made her Broadway debut in Hadestown in 2021! Hailing from Calgary, Alberta, she is an honors graduate from Berklee College of Music. Favorite credits include her three-time award-winning performances of Celie in The Color Purple and Hadestown\u2019s Canadian premiere. For Rome and Tayo. @taraatee",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Tara_Jackson.jpg"
+      },
+      {
+        "role": "Hades",
+        "performer": "Alex Puette",
+        "replaces": null,
+        "bio": "Broadway debut! Tours: Legally Blonde, Young Frankenstein, A Christmas Story, Riff in West Side Story (international). Favorite regional: Jersey Boys (Nick Massi), Singin\u2019 in the Rain (Don Lockwood), Joseph\u2026 (Pharaoh), A Chorus Line (Greg). BFA: University of Michigan. Endless gratitude to Mom and Dad, Brad and Margo, Archie and Billy. For JoJo. @apuette",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Alex_Puette.jpg"
+      },
+      {
+        "role": "Worker",
+        "performer": "Brandon Cameron",
+        "replaces": null,
+        "bio": "Broadway debut! Regional: Sight&Sound, American Music Theatre. Film: Cupid for Christmas. So grateful and excited to be joining the Hadestown family. God is good! Love to Mom, Mikayla, Laurel, family, friends and mentors. Special thanks to Jeremy and the Nicolosi & Co. team. BFA Shenandoah University Conservatory \u201922. Instagram: @_de_la_musique",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Brandon_Cameron.jpg"
       }
     ]
   }
