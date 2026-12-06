@@ -2646,10 +2646,74 @@
     ]
   },
   {
-    "perf_id": "current",
+    "perf_id": 158819,
     "date_text": "Fri, Dec 4, 2026 at 7:00 PM",
     "datetime": "2026-12-04T19:00:00",
     "expected_label": "Fri, Dec 4, 2026 at 7:00 PM",
+    "date_match": true,
+    "served_date": null,
+    "no_changes": false,
+    "changes": [
+      {
+        "role": "Persephone",
+        "performer": "Tara Jackson",
+        "replaces": null,
+        "bio": "is honored to have made her Broadway debut in Hadestown in 2021! Hailing from Calgary, Alberta, she is an honors graduate from Berklee College of Music. Favorite credits include her three-time award-winning performances of Celie in The Color Purple and Hadestown\u2019s Canadian premiere. For Rome and Tayo. @taraatee",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Tara_Jackson.jpg"
+      },
+      {
+        "role": "Fate",
+        "performer": "Emily Afton",
+        "replaces": null,
+        "bio": "Broadway: Am\u00e9lie, Hair. National tour: Hair, Priscilla Queen of the Desert, I Love a Piano. Regional: Am\u00e9lie (CTG), Waitress (A.R.T.). When not doing theatre, she tours nationally singing with the bands Saved by the 90s and Emergency Tiara. BFA: Emerson College. Honored to get to tell this story. @emafton",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Emily_Afton.jpg"
+      },
+      {
+        "role": "Worker",
+        "performer": "Alex Lugo",
+        "replaces": null,
+        "bio": "Alex uses they/them pronouns. International: Hadestown Australia. Tour: Hadestown, Rent 20th anniversary. Television: \u201cAnd Just Like That\u201d on MAX & \u201cThe Late Late Show With James Cordon.\u201d NYU Tisch alum. For my family, Adreanna, Ben & TNB2S+ pioneers.",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/Hadestown-A.-Lugo-5-5-25.jpg"
+      }
+    ]
+  },
+  {
+    "perf_id": 158822,
+    "date_text": "Sat, Dec 5, 2026 at 2:00 PM",
+    "datetime": "2026-12-05T14:00:00",
+    "expected_label": "Sat, Dec 5, 2026 at 2:00 PM",
+    "date_match": true,
+    "served_date": null,
+    "no_changes": false,
+    "changes": [
+      {
+        "role": "Persephone",
+        "performer": "Tara Jackson",
+        "replaces": null,
+        "bio": "is honored to have made her Broadway debut in Hadestown in 2021! Hailing from Calgary, Alberta, she is an honors graduate from Berklee College of Music. Favorite credits include her three-time award-winning performances of Celie in The Color Purple and Hadestown\u2019s Canadian premiere. For Rome and Tayo. @taraatee",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Tara_Jackson.jpg"
+      },
+      {
+        "role": "Fate",
+        "performer": "Emily Afton",
+        "replaces": null,
+        "bio": "Broadway: Am\u00e9lie, Hair. National tour: Hair, Priscilla Queen of the Desert, I Love a Piano. Regional: Am\u00e9lie (CTG), Waitress (A.R.T.). When not doing theatre, she tours nationally singing with the bands Saved by the 90s and Emergency Tiara. BFA: Emerson College. Honored to get to tell this story. @emafton",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Emily_Afton.jpg"
+      },
+      {
+        "role": "Worker",
+        "performer": "Alex Lugo",
+        "replaces": null,
+        "bio": "Alex uses they/them pronouns. International: Hadestown Australia. Tour: Hadestown, Rent 20th anniversary. Television: \u201cAnd Just Like That\u201d on MAX & \u201cThe Late Late Show With James Cordon.\u201d NYU Tisch alum. For my family, Adreanna, Ben & TNB2S+ pioneers.",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/Hadestown-A.-Lugo-5-5-25.jpg"
+      }
+    ]
+  },
+  {
+    "perf_id": "current",
+    "date_text": "Sat, Dec 5, 2026 at 7:30 PM",
+    "datetime": "2026-12-05T19:30:00",
+    "expected_label": "Sat, Dec 5, 2026 at 7:30 PM",
     "date_match": true,
     "served_date": null,
     "no_changes": false,
