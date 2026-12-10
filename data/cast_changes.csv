@@ -245,8 +245,10 @@ datetime,perf_id,role,performer,replaces
 2026-12-06T19:30:00,158828,Fate,Sydney Parra,
 2026-12-06T19:30:00,158828,Worker,Alex Lugo,
 2026-12-06T19:30:00,158828,Worker,Max Kumangai,
-2026-12-08T19:00:00,current,Persephone,Khori Michelle Petinaud,
-2026-12-08T19:00:00,current,Fate,Emily Afton,
-2026-12-08T19:00:00,current,Fate,Sydney Parra,
-2026-12-08T19:00:00,current,Worker,Aryn Bohannon,
-2026-12-08T19:00:00,current,Worker,Alex Lugo,Emily Afton
+2026-12-08T19:00:00,158830,Persephone,Khori Michelle Petinaud,
+2026-12-08T19:00:00,158830,Fate,Emily Afton,
+2026-12-08T19:00:00,158830,Fate,Sydney Parra,
+2026-12-08T19:00:00,158830,Worker,Aryn Bohannon,
+2026-12-08T19:00:00,158830,Worker,Alex Lugo,Emily Afton
+2026-12-09T19:00:00,current,Persephone,Khori Michelle Petinaud,
+2026-12-09T19:00:00,current,Fate,Alex Lugo,
