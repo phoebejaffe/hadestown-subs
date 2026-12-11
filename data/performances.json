@@ -2880,7 +2880,7 @@
     ]
   },
   {
-    "perf_id": "current",
+    "perf_id": 158832,
     "date_text": "Wed, Dec 9, 2026 at 7:00 PM",
     "datetime": "2026-12-09T19:00:00",
     "expected_label": "Wed, Dec 9, 2026 at 7:00 PM",
@@ -2901,6 +2901,38 @@
         "replaces": null,
         "bio": "Alex uses they/them pronouns. International:Hadestown Australia. Tour: Hadestown, Rent20th anniversary. Television: \u201cAnd Just LikeThat\u201d on MAX & \u201cThe Late Late Show WithJames Cordon.\u201d NYU Tisch alum. For myfamily, Adreanna, Ben & TNB2S+ pioneers.",
         "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/Hadestown-A.-Lugo-5-5-25.jpg"
+      }
+    ]
+  },
+  {
+    "perf_id": "current",
+    "date_text": "Thu, Dec 10, 2026 at 7:00 PM",
+    "datetime": "2026-12-10T19:00:00",
+    "expected_label": "Thu, Dec 10, 2026 at 7:00 PM",
+    "date_match": true,
+    "served_date": null,
+    "no_changes": false,
+    "changes": [
+      {
+        "role": "Persephone",
+        "performer": "Khori Michelle Petinaud",
+        "replaces": null,
+        "bio": "Broadway: Just in Time (OBC), Lempicka (OBC), Chicago the Musical, Moulin Rouge! The Musical (OBC), Aladdin the Musical (OBC) and Bob Fosse\u2019s Dancin\u2019 (Chita Award winner). Other credits include The Radio City Rockettes (2022 season), Sweet Gwen Suite (City Center; Hudson Valley Dance Festival). Television: \u201cThe Gilded Age,\u201d \u201cUp Here,\u201d Rent: Live, \u201cThe Marvelous Mrs. Maisel,\u201d \u201cVinyl,\u201d \u201cThe Knick\u201d and \u201cZ: The Beginning of Everything.\u201d Thank you to God, the entire Hadestown team, the loves of my life, Waynie and Carver, CESD and my family/friends! @kmr8787",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/Hadestown-K.-Petinaud-Cropped.jpg"
+      },
+      {
+        "role": "Fate",
+        "performer": "Aryn Bohannon",
+        "replaces": null,
+        "bio": "Broadway: SIX the Musical. National tour: SIX the Musical. BFA, Boston Conservatory at Berklee College of Music. So happy to be involved in my favorite musical, and to work alongside such talented folks. Thank you to my incredible team at DGRW and my endlessly supportive partner, Joe. @arynboh",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/Hadestown-A.-Bohannon-Cropped.jpg"
+      },
+      {
+        "role": "Worker in \"We Raise Our Cups\"",
+        "performer": "Alexa Giries",
+        "replaces": null,
+        "bio": "Alexa Giries is a passionate performer with a love for musical theatre and the performing arts. Her previous roles include Juliet in Romeo and Juliet, Charlotte in Pride and Prejudice, and Atina in The Little Mermaid. With experience both onstage and behind the scenes, Alexa continues to grow as an artist and pursue her passion for storytelling. She is excited for new opportunities and hopes to inspire others through her performances.",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/Headshot_-Alexa-Giries.jpg"
       }
     ]
   }
