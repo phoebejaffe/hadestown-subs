@@ -252,6 +252,8 @@ datetime,perf_id,role,performer,replaces
 2026-12-08T19:00:00,158830,Worker,Alex Lugo,Emily Afton
 2026-12-09T19:00:00,158832,Persephone,Khori Michelle Petinaud,
 2026-12-09T19:00:00,158832,Fate,Alex Lugo,
-2026-12-10T19:00:00,current,Persephone,Khori Michelle Petinaud,
-2026-12-10T19:00:00,current,Fate,Aryn Bohannon,
-2026-12-10T19:00:00,current,"Worker in ""We Raise Our Cups""",Alexa Giries,
+2026-12-10T19:00:00,158834,Persephone,Khori Michelle Petinaud,
+2026-12-10T19:00:00,158834,Fate,Aryn Bohannon,
+2026-12-10T19:00:00,158834,"Worker in ""We Raise Our Cups""",Alexa Giries,
+2026-12-11T19:00:00,current,Worker,Brandon Cameron,
+2026-12-11T19:00:00,current,Worker,Aryn Bohannon,
