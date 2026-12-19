@@ -3125,7 +3125,7 @@
     ]
   },
   {
-    "perf_id": "current",
+    "perf_id": 158854,
     "date_text": "Fri, Dec 18, 2026 at 7:00 PM",
     "datetime": "2026-12-18T19:00:00",
     "expected_label": "Fri, Dec 18, 2026 at 7:00 PM",
@@ -3133,5 +3133,23 @@
     "served_date": null,
     "no_changes": true,
     "changes": []
+  },
+  {
+    "perf_id": "current",
+    "date_text": "Sat, Dec 19, 2026 at 2:00 PM",
+    "datetime": "2026-12-19T14:00:00",
+    "expected_label": "Sat, Dec 19, 2026 at 2:00 PM",
+    "date_match": true,
+    "served_date": null,
+    "no_changes": false,
+    "changes": [
+      {
+        "role": "Worker",
+        "performer": "Tanner Ray Wilson",
+        "replaces": null,
+        "bio": "(Swing) Broadway: Cats, Head Over Heels (OBC). Other favorites include R+H\u2019s Cinderella (first national), Radio City\u2019s NY Spectacular, \u201cSaturday Night Live\u201d and Lempicka: A New Musical (associate choreographer, La Jolla Playhouse). All my love to my family, CESD, Ruby. Cheers! @tannerraywilson",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Tanner_Ray_Wilson.jpg"
+      }
+    ]
   }
 ]
