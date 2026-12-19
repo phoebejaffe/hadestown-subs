@@ -3107,7 +3107,7 @@
     ]
   },
   {
-    "perf_id": "current",
+    "perf_id": 158852,
     "date_text": "Thu, Dec 17, 2026 at 7:00 PM",
     "datetime": "2026-12-17T19:00:00",
     "expected_label": "Thu, Dec 17, 2026 at 7:00 PM",
@@ -3123,5 +3123,15 @@
         "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Tanner_Ray_Wilson.jpg"
       }
     ]
+  },
+  {
+    "perf_id": "current",
+    "date_text": "Fri, Dec 18, 2026 at 7:00 PM",
+    "datetime": "2026-12-18T19:00:00",
+    "expected_label": "Fri, Dec 18, 2026 at 7:00 PM",
+    "date_match": true,
+    "served_date": null,
+    "no_changes": true,
+    "changes": []
   }
 ]
