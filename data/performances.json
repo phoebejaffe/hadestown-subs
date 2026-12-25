@@ -3246,7 +3246,7 @@
     ]
   },
   {
-    "perf_id": "current",
+    "perf_id": 158866,
     "date_text": "Wed, Dec 23, 2026 at 7:30 PM",
     "datetime": "2026-12-23T19:30:00",
     "expected_label": "Wed, Dec 23, 2026 at 7:30 PM",
@@ -3274,6 +3274,24 @@
         "replaces": "KC Dela Cruz",
         "bio": "Broadway: SIX the Musical. National tour: SIX the Musical. BFA, Boston Conservatory at Berklee College of Music. So happy to be involved in my favorite musical, and to work alongside such talented folks. Thank you to my incredible team at DGRW and my endlessly supportive partner, Joe. @arynboh",
         "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/Hadestown-A.-Bohannon-Cropped.jpg"
+      }
+    ]
+  },
+  {
+    "perf_id": "current",
+    "date_text": "Thu, Dec 24, 2026 at 1:00 PM",
+    "datetime": "2026-12-24T13:00:00",
+    "expected_label": "Thu, Dec 24, 2026 at 1:00 PM",
+    "date_match": true,
+    "served_date": null,
+    "no_changes": false,
+    "changes": [
+      {
+        "role": "Hades",
+        "performer": "Max Kumangai",
+        "replaces": "Ben Davis",
+        "bio": "he/him. Max is grateful to be in his fourth year at Hadestown. Broadway: Jagged Little Pill (OBC), Waitress (OBC). Off-Broadway: What\u2019s That Smell, Lysistrata Jones and The Civil War. First national tour: Waitress, Hair and Joseph. Five shows at Encores! Television/film: \u201cBoardwalk Empire\u201d and \u201cVinyl,\u201d and live capture of Waitress. Umich 2008!",
+        "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Max_Kumangai.jpg"
       }
     ]
   }
