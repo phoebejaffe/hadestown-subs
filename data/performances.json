@@ -3278,7 +3278,7 @@
     ]
   },
   {
-    "perf_id": "current",
+    "perf_id": 158868,
     "date_text": "Thu, Dec 24, 2026 at 1:00 PM",
     "datetime": "2026-12-24T13:00:00",
     "expected_label": "Thu, Dec 24, 2026 at 1:00 PM",
@@ -3294,5 +3294,15 @@
         "headshot": "https://assets.atthisplaybill.com/headshots/transforms/_headshot/2_Max_Kumangai.jpg"
       }
     ]
+  },
+  {
+    "perf_id": "current",
+    "date_text": "Sat, Dec 26, 2026 at 2:00 PM",
+    "datetime": "2026-12-26T14:00:00",
+    "expected_label": "Sat, Dec 26, 2026 at 2:00 PM",
+    "date_match": true,
+    "served_date": null,
+    "no_changes": true,
+    "changes": []
   }
 ]
